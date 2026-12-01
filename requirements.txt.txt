@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pymupdf
+pillow
+pydantic
+numpy
+opencv-python-headless
+rapidocr-onnxruntime
